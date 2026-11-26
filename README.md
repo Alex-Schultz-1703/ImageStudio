@@ -53,13 +53,14 @@ Image Studio Desktop brings professional image processing to your own computer, 
       <img src="https://github.com/user-attachments/assets/47546bb6-50e3-4453-95cb-8459b63b506a" width="100%" alt="Main window">
     </td>
     <td width="34%" valign="top">
-      <img src="https://github.com/user-attachments/assets/b01f468c-e0fb-4ebc-bea3-7fb5f8d9f4df" width="100%" alt="History">
+      <img src="https://github.com/user-attachments/assets/591fb2fc-3e35-48da-9e62-07e4704bfec5" width="100%" alt="History">
+
 
     </td>
   </tr>
   <tr>
     <td width="34%" valign="top">
-      <img src="СЮДА_ТРЕТИЙ_СКРИН" width="100%" alt="History">
+      <img src="СЮДА_ТРЕТИЙ_СКРИН" width="100%" alt="Settings">
     </td>
   </tr>
 </table>
