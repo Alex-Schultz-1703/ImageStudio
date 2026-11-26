@@ -45,8 +45,6 @@ Image Studio Desktop brings professional image processing to your own computer, 
 
 ## Screenshots
 
-## Screenshots
-
 <table>
   <tr>
     <td rowspan="2" width="66%" valign="top">
