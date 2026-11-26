@@ -1,4 +1,4 @@
-<img width="1316" height="1484" alt="logo" src="https://github.com/user-attachments/assets/adaba18f-81ee-4792-86bb-8832ec27bada" />
+<img width="320" height="320" alt="logo" src="https://github.com/user-attachments/assets/adaba18f-81ee-4792-86bb-8832ec27bada" />
 <div align="center">
 
 # Image Studio Desktop
