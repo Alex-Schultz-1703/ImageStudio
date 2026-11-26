@@ -1,6 +1,6 @@
-<img align="center" width="280" height="280" alt="logo" src="https://github.com/user-attachments/assets/adaba18f-81ee-4792-86bb-8832ec27bada" />
-<div align="center">
 
+<div align="center">
+<img src="https://github.com/user-attachments/assets/adaba18f-81ee-4792-86bb-8832ec27bada" width="200" height="200" alt="Image Studio logo" />
 # Image Studio Desktop
 
 **Batch convert. Cut out backgrounds with AI. Compress with precision.**
