@@ -45,6 +45,9 @@ Image Studio Desktop brings professional image processing to your own computer, 
 
 ## Screenshots
 
+<img width="1068" height="911" alt="image" src="https://github.com/user-attachments/assets/47546bb6-50e3-4453-95cb-8459b63b506a" />
+
+
 <!-- Put your images in docs/ with these names, then uncomment the table below.
      Suggested size: 1200 px wide, PNG or WebP. -->
 <!--
