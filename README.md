@@ -1,6 +1,6 @@
 # Image Studio Desktop
 
-Image Studio Desktop is a modern, high-performance desktop workstation designed for batch image conversion, deep neural background matting, and interactive visual compression inspired by Google Squoosh. Built specifically for digital creators, e-commerce managers, photographers, and web developers, it brings professional-grade image processing locally to your machine with complete data privacy and zero cloud dependencies.
+Image Studio Desktop is a modern, high-performance desktop workstation designed for batch image conversion, deep neural background matting, and interactive visual compression inspired. Built specifically for digital creators, e-commerce managers, photographers, and web developers, it brings professional-grade image processing locally to your machine with complete data privacy and zero cloud dependencies.
 
 The desktop environment is powered by **PySide6 (Qt for Python)**, **ONNX Runtime**, and **Pillow**, delivering fluid 60 FPS UI transitions, multithreaded CPU/GPU acceleration, and a bespoke frameless dark interface.
 
@@ -48,7 +48,7 @@ Integrated ONNX Runtime inference using `rembg` session pipelines. Choose betwee
   - **OLED Black**: True black (#000000) for OLED displays and high-contrast workflows.
   - **Clean Light**: Crisp minimalist white (#f8fafc) designed for daytime office environments.
 - Comprehensive localization system (English default, Russian available via Settings).
-- Full audit log in the **History** tab: Inspect past conversions, compare initial vs final byte sizes, or re-open any past file directly in the Squoosh Studio.
+- Full audit log in the **History** tab: Inspect past conversions, compare initial vs final byte sizes, or re-open any past file directly in the Image Studio.
 
 ---
 
@@ -145,7 +145,7 @@ image_studio/
 │   └── remover.py        # ONNX Runtime model downloader & rembg execution engine
 ├── gui/
 │   ├── main_window.py    # Main window UI, parallel queues, dock navigation, settings panel
-│   ├── viewer.py         # Squoosh split-canvas dialog, modern inputs, macOS titlebar, zoom engine
+│   ├── viewer.py         # Split-canvas dialog, modern inputs, macOS titlebar, zoom engine
 │   └── worker.py         # Asynchronous QThread task worker pipelines
 ├── main.py               # Application entrypoint & animated splash screen loader
 ├── icon.ico              # Multi-resolution application icon (16x16 to 256x256)
