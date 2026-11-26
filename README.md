@@ -45,7 +45,23 @@ Image Studio Desktop brings professional image processing to your own computer, 
 
 ## Screenshots
 
-<img width="1068" height="911" alt="image" src="https://github.com/user-attachments/assets/47546bb6-50e3-4453-95cb-8459b63b506a" />
+## Screenshots
+
+<table>
+  <tr>
+    <td rowspan="2" width="66%" valign="top">
+      <img src="https://github.com/user-attachments/assets/47546bb6-50e3-4453-95cb-8459b63b506a" width="100%" alt="Main window">
+    </td>
+    <td width="34%" valign="top">
+      <img src="СЮДА_ВТОРОЙ_СКРИН" width="100%" alt="Quality Studio">
+    </td>
+  </tr>
+  <tr>
+    <td width="34%" valign="top">
+      <img src="СЮДА_ТРЕТИЙ_СКРИН" width="100%" alt="History">
+    </td>
+  </tr>
+</table>
 
 
 <!-- Put your images in docs/ with these names, then uncomment the table below.
