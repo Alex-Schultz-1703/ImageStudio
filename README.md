@@ -1,9 +1,11 @@
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/adaba18f-81ee-4792-86bb-8832ec27bada" width="200" height="200" alt="Image Studio logo" />
-# Image Studio Desktop
 
-**Batch convert. Cut out backgrounds with AI. Compress with precision.**
+<img src="https://github.com/user-attachments/assets/adaba18f-81ee-4792-86bb-8832ec27bada" width="200" height="200" alt="Image Studio logo" />
+
+<h1>Image Studio Desktop</h1>
+
+<b>Batch convert. Cut out backgrounds with AI. Compress with precision.</b>
 
 A fast, private desktop workstation for creators, photographers, e-commerce teams, and web developers.
 Everything runs locally on your machine, with no cloud and no uploads.
