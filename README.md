@@ -55,8 +55,6 @@ Image Studio Desktop brings professional image processing to your own computer, 
     <td width="34%" valign="top">
       <img src="https://github.com/user-attachments/assets/b01f468c-e0fb-4ebc-bea3-7fb5f8d9f4df" width="100%" alt="History">
 
-
-    </td>
   </tr>
   <tr>
     <td width="34%" valign="top">
