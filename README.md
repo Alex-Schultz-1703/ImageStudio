@@ -302,4 +302,4 @@ Issues and pull requests are welcome. Fork the repo, create a feature branch, an
 
 ## License
 
-Released under the **MIT License**. See the [`LICENSE`]([LICENSE](https://github.com/Alex-Schultz-1703/ImageStudio/blob/main/LICENSE.md)) file for details.
+Released under the **MIT License**. See the [`LICENSE`](https://github.com/Alex-Schultz-1703/ImageStudio/blob/main/LICENSE.md) file for details.
