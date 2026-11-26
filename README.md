@@ -17,8 +17,12 @@ Everything runs locally on your machine, with no cloud and no uploads.
 
 </div>
 
-<!-- Add a screenshot or GIF here:
-<p align="center"><img src="docs/screenshot.png" width="860" alt="Image Studio screenshot"></p>
+<!-- HERO IMAGE: main window screenshot or a short GIF.
+     Put the file in docs/ and uncomment the block below. -->
+<!--
+<p align="center">
+  <img src="docs/hero.png" width="900" alt="Image Studio main window">
+</p>
 -->
 
 ---
@@ -33,6 +37,43 @@ Image Studio Desktop brings professional image processing to your own computer, 
 | **AI background removal** | Eight local segmentation models, switchable on the fly |
 | **Quality Studio** | Squoosh-style before/after editor with live size estimation |
 | **Polished desktop UI** | Frameless window, three themes, English and Russian |
+
+---
+
+## Screenshots
+
+<!-- Put your images in docs/ with these names, then uncomment the table below.
+     Suggested size: 1200 px wide, PNG or WebP. -->
+<!--
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/queue.png" alt="File Queue and Finished Files"><br>
+      <sub><b>File Queue and Finished Files</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/studio.png" alt="Quality Studio"><br>
+      <sub><b>Quality Studio with before/after curtain</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/background-removal.png" alt="Background removal"><br>
+      <sub><b>AI background removal</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/history.png" alt="History tab"><br>
+      <sub><b>History tab</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="docs/themes.png" alt="Dark Slate, OLED Black and Clean Light themes"><br>
+      <sub><b>Dark Slate, OLED Black, and Clean Light themes</b></sub>
+    </td>
+  </tr>
+</table>
+-->
 
 ---
 
@@ -84,7 +125,7 @@ Inference runs through ONNX Runtime using `rembg` session pipelines. Pick the mo
 
 | Model | Best for | Size |
 | --- | --- | --- |
-| `bria-rmbg` | High-resolution edge preservation and maximum fidelity on portraits, products, and catalogs | 1.02 GB |
+| `bria-rmbg` | High-resolution edge preservation and maximum fidelity on portraits, products, and catalogs | n/a |
 | `isnet-general-use` | Balanced, fast, general-purpose segmentation | ~170 MB |
 | `u2net` | Classic, battle-tested salient object segmentation | ~176 MB |
 | `birefnet-general-lite` | Rapid iteration and lower RAM usage | ~140 MB |
