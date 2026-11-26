@@ -84,7 +84,7 @@ Inference runs through ONNX Runtime using `rembg` session pipelines. Pick the mo
 
 | Model | Best for | Size |
 | --- | --- | --- |
-| `bria-rmbg` | High-resolution edge preservation and maximum fidelity on portraits, products, and catalogs | n/a |
+| `bria-rmbg` | High-resolution edge preservation and maximum fidelity on portraits, products, and catalogs | 1.02 GB |
 | `isnet-general-use` | Balanced, fast, general-purpose segmentation | ~170 MB |
 | `u2net` | Classic, battle-tested salient object segmentation | ~176 MB |
 | `birefnet-general-lite` | Rapid iteration and lower RAM usage | ~140 MB |
